@@ -7,7 +7,7 @@
    <li><a href="wiki/TechDocs/PhysicalArchitecture.md">Physical Architecture</a></li>
    <li><a href="wiki/TechDocs/TechStacks.md">Tech Stack</a></li>
  </ul> 
-<li> 
+</li> 
 </ul>
 
 
