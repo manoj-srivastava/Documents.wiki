@@ -1,4 +1,30 @@
-`<style>
+`
+
+<ul id="myUL">
+<li><span class="caret"><a href="/wiki/TechDocs/technicalDetails.md">Technical Details</a></span>
+<ul class="nested">
+  <li>Water</li>
+  <li>Coffee</li>
+  <li><span class="caret">Tea</span>
+	<ul class="nested">
+	  <li>Black Tea</li>
+	  <li>White Tea</li>
+	  <li><span class="caret">Green Tea</span>
+		<ul class="nested">
+		  <li>Sencha</li>
+		  <li>Gyokuro</li>
+		  <li>Matcha</li>
+		  <li>Pi Lo Chun</li>
+		</ul>
+	  </li>
+	</ul>
+  </li>
+</ul>
+</li>
+</ul> 
+
+
+<style>
 
 ul, #myUL {
   list-style-type: none;
@@ -39,27 +65,4 @@ for (i = 0; i < toggler.length; i++) {
 	this.classList.toggle("caret-down");
   });
 }
-</script>
-
-<ul id="myUL">
-<li><span class="caret">Beverages</span>
-<ul class="nested">
-  <li>Water</li>
-  <li>Coffee</li>
-  <li><span class="caret">Tea</span>
-	<ul class="nested">
-	  <li>Black Tea</li>
-	  <li>White Tea</li>
-	  <li><span class="caret">Green Tea</span>
-		<ul class="nested">
-		  <li>Sencha</li>
-		  <li>Gyokuro</li>
-		  <li>Matcha</li>
-		  <li>Pi Lo Chun</li>
-		</ul>
-	  </li>
-	</ul>
-  </li>
-</ul>
-</li>
-</ul> `
+</script>`
