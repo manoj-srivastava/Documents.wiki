@@ -1,6 +1,6 @@
 `
 <ul id="techdocs">
-<li><span class="caret">Technical Documents/span>
+<li><span class="caret">Technical Documents</span>
 <ul class="nested">
   <li><a href="wiki/TechDocs/TechnicalDetails.md">Developer Docs</a></li>
   <li><a href="wiki/TechDocs/Architecture.md">Architecture</a></li>
