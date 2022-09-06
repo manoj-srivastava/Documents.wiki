@@ -1,6 +1,12 @@
 `
 
 <ul id="myUL">
+<li><span class="caret"><a href="wiki/TechDocs/TechnicalDetails.md">Scrum KPI</a></span>
+<ul class="nested">
+  <li>DIR</li>
+  <li>DSR</li>
+</ul>
+<li>
 <li><span class="caret"><a href="wiki/TechDocs/TechnicalDetails.md">Technical Details</a></span>
 <ul class="nested">
   <li>Water</li>
