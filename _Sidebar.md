@@ -1,8 +1,44 @@
 `
+<ul id="techdocs">
+<li><span class="caret">Technical Documents/span>
+<ul class="nested">
+  <li><a href="wiki/TechDocs/TechnicalDetails.md">Developer Docs</a></li>
+  <li><a href="wiki/TechDocs/Architecture.md">Architecture</a></li>
+   <li><a href="wiki/TechDocs/PhysicalArchitecture.md">Physical Architecture</a></li>
+   <li><a href="wiki/TechDocs/TechStacks.md">Tech Stack</a></li>
+   
+   
+</ul>
+
 
 <ul id="myUL">
 <li><span class="caret">Scrum KPI/span>
 <ul class="nested">
+  <li><a href="wiki/scrum-kpi/scrum-dir.md">DIR</a></li>
+  <li><a href="wiki/scrum-kpi/scrum-dsr.md">DSR</a></li>  
+  <li><a href="wiki/scrum-kpi/scrum-AverageResolutiontime.md">Average Resolution Time</a></li>  
+  <li><a href="wiki/scrum-kpi/scrum-CodeBuildTime.md">Code Build Time</a></li>  
+  <li><a href="wiki/scrum-kpi/scrum-CycleTime.md">DIR</a></li>
+  
+  <li><a href="wiki/scrum-kpi/scrum-dsr.md">DSR</a></li>
+  <li><a href="wiki/scrum-kpi/scrum-dir.md">DIR</a></li>
+  <li><a href="wiki/scrum-kpi/scrum-dsr.md">DSR</a></li>
+  <li><a href="wiki/scrum-kpi/scrum-dir.md">DIR</a></li>
+  <li><a href="wiki/scrum-kpi/scrum-dsr.md">DSR</a></li>
+  <li><a href="wiki/scrum-kpi/scrum-dir.md">DIR</a></li>
+  <li><a href="wiki/scrum-kpi/scrum-dsr.md">DSR</a></li>
+  <li><a href="wiki/scrum-kpi/scrum-dir.md">DIR</a></li>
+  <li><a href="wiki/scrum-kpi/scrum-dsr.md">DSR</a></li>
+  <li><a href="wiki/scrum-kpi/scrum-dir.md">DIR</a></li>
+  <li><a href="wiki/scrum-kpi/scrum-dsr.md">DSR</a></li>
+  <li><a href="wiki/scrum-kpi/scrum-dir.md">DIR</a></li>
+  <li><a href="wiki/scrum-kpi/scrum-dsr.md">DSR</a></li>
+  <li><a href="wiki/scrum-kpi/scrum-dir.md">DIR</a></li>
+  <li><a href="wiki/scrum-kpi/scrum-dsr.md">DSR</a></li>
+  <li><a href="wiki/scrum-kpi/scrum-dir.md">DIR</a></li>
+  <li><a href="wiki/scrum-kpi/scrum-dsr.md">DSR</a></li>
+  <li><a href="wiki/scrum-kpi/scrum-dir.md">DIR</a></li>
+  <li><a href="wiki/scrum-kpi/scrum-dsr.md">DSR</a></li>
   <li><a href="wiki/scrum-kpi/scrum-dir.md">DIR</a></li>
   <li><a href="wiki/scrum-kpi/scrum-dsr.md">DSR</a></li>
 </ul>
