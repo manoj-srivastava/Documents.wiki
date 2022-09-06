@@ -1,7 +1,7 @@
 `
 
 <ul id="myUL">
-<li><span class="caret"><a href="/wiki/TechDocs/technicalDetails.md">Technical Details</a></span>
+<li><span class="caret"><a href="/wiki/TechDocs/TechnicalDetails.md">Technical Details</a></span>
 <ul class="nested">
   <li>Water</li>
   <li>Coffee</li>
