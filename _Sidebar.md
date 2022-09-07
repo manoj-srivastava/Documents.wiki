@@ -14,14 +14,39 @@
 <ul id="KPIs">
 <li><span class="caret">Scrum KPI</span>
 <ul class="nested">
-  <li><a href="wiki/scrum-kpi/scrum-dir.md">DIR</a></li>
-  <li><a href="wiki/scrum-kpi/scrum-dsr.md">DSR</a></li>  
+   <li><a href="wiki/scrum-kpi/StoryCount.md">Story Count</a></li>
   <li><a href="wiki/scrum-kpi/scrum-AverageResolutiontime.md">Average Resolution Time</a></li>  
   <li><a href="wiki/scrum-kpi/scrum-CodeBuildTime.md">Code Build Time</a></li>  
-  <li><a href="wiki/scrum-kpi/scrum-CycleTime.md">DIR</a></li>
+  <li><a href="wiki/scrum-kpi/scrum-CycleTime.md">Cycle Time</a></li>  
+  <li><a href="wiki/scrum-kpi/JiraTechDebt.md">Jira Tech Debt</a></li>
+  <li><a href="wiki/scrum-kpi/MeanTimeToMerge.md">Mean Time To Merge</a></li>  
+  <li><a href="wiki/scrum-kpi/NumberOfCheckInandMerge.md">Number Of Check In and Merge</a></li>
+  <li><a href="wiki/scrum-kpi/SprintCapacity.md">Sprint Capacity</a></li>  
+  <li><a href="wiki/scrum-kpi/SprintPredictibility.md">Sprint Predictibility</a></li>  
+  <li><a href="wiki/scrum-kpi/SprintVelocity.md">Sprint Velocity</a></li>
+  <li><a href="wiki/scrum-kpi/Throughtput.md">Throughtput</a></li>
   
-  <li><a href="wiki/scrum-kpi/scrum-dsr.md">DSR</a></li>
-  <li><a href="wiki/scrum-kpi/scrum-dir.md">DIR</a></li>
+   <li><a href="wiki/scrum-kpi/scrum-dir.md">DIR</a></li>
+  <li><a href="wiki/scrum-kpi/scrum-dsr.md">DSR</a></li>   
+ <li><a href="wiki/scrum-kpi/FirstTimePassRate.md">First Time Pass Rate</a></li> 
+<li><a href="wiki/scrum-kpi/DefectRejectionRate.md">Defect Rejection Rate</a></li>
+  <li><a href="wiki/scrum-kpi/DefectRemovalEfficiency.md">Defect Removal Efficiency</a></li>
+  
+  <li><a href="wiki/scrum-kpi/DefectCountByPriority.md">Defect Count By Priority</a></li>
+  
+  <li><a href="wiki/scrum-kpi/DefectRCA.md">Defect RCA</a></li>
+  <li><a href="wiki/scrum-kpi/CodeQuality.md">Code Quality</a></li>
+  <li><a href="wiki/scrum-kpi/SonarVoilations.md">Sonar Voilations</a></li>
+  <li><a href="wiki/scrum-kpi/UnitTesting.md">Unit Testing</a></li>
+  <li><a href="wiki/scrum-kpi/TestExecutionAndPassPercentage.md">Test Execution And Pass Percentage</a></li>
+  <li><a href="wiki/scrum-kpi/SonarTechDebt.md">SonarTechDebt</a></li>
+  <li><a href="wiki/scrum-kpi/SprintAutomationCoverage.md">Sprint Automation Coverage</a></li>
+  <li><a href="wiki/scrum-kpi/RegressionAutomationCoverage..md">Regression Automation Coverage.</a></li>
+  
+  <li><a href="wiki/scrum-kpi/ReleaseFrequency.md">Release Frequency</a></li>
+  <li><a href="wiki/scrum-kpi/ValueDelivered.md">Value Delivered</a></li>
+  
+  
 </ul>
 </li>
 
