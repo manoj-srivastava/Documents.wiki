@@ -1,14 +1,32 @@
 `
-<ul id="techdocs">
-<li><span class="caret">Technical Documents</span>
+<ul id="userguide">
+<li><span class="caret">Users Guide</span>
 <ul class="nested">
-  <li><a href="wiki/TechDocs/TechnicalDetails.md">Developer Docs</a></li>
-  <li><a href="wiki/TechDocs/Architecture.md">Architecture</a></li>
-   <li><a href="wiki/TechDocs/PhysicalArchitecture.md">Physical Architecture</a></li>
-   <li><a href="wiki/TechDocs/TechStacks.md">Tech Stack</a></li>
+  <li><a href="wiki/TechDocs/TechnicalDetails.md">Global Configuration</a></li>
+  <li><a href="wiki/TechDocs/Architecture.md">Project Configuration</a></li>
+   <li><a href="wiki/TechDocs/PhysicalArchitecture.md">Access Management</a></li>
+   <li><a href="wiki/TechDocs/TechStacks.md">Supported Tools</a></li>
  </ul> 
 </li> 
 </ul>
+
+<ul id="devguide">
+<li><span class="caret">Developer Guide</span>
+<ul class="nested">
+  <li><a href="wiki/TechDocs/TechnicalDetails.md">Architecture (logical and Physical)</a></li>
+  <li><a href="wiki/TechDocs/Architecture.md">Tech Stack</a></li>
+   <li><a href="wiki/TechDocs/PhysicalArchitecture.md">Contribution Guidelines</a></li>
+   <li><a href="wiki/TechDocs/TechStacks.md">Developer System Setup</a></li>
+   <li><a href="wiki/TechDocs/TechStacks.md">Database and Build Setup</a></li>
+   <li><a href="wiki/TechDocs/TechStacks.md">Database Collections</a></li>
+   <li><a href="wiki/TechDocs/TechStacks.md">Code Quality Acceptance Criteria</a></li>   
+   <li><a href="wiki/TechDocs/TechStacks.md">MR Guideline</a></li>
+   
+   
+ </ul> 
+</li> 
+</ul>
+
 
 
 <ul id="KPIs">
@@ -49,6 +67,8 @@
   
 </ul>
 </li>
+
+<li><span class="caret">Kanban KPI</span>
 
 </ul> 
 
