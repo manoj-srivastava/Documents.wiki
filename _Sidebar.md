@@ -1,6 +1,6 @@
 `
 <ul id="userguide">
-<li><span class="caret">**Users Guide**</span>
+<li><span class="caret"><b>Users Guide</b></span>
 <ul class="nested">
   <li><a href="wiki/TechDocs/TechnicalDetails.md">Global Configuration</a></li>
   <li><a href="wiki/TechDocs/Architecture.md">Project Configuration</a></li>
