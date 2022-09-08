@@ -11,7 +11,7 @@
 </ul>
 
 <ul id="devguide">
-<li><span class="caret">**Developer Guide**</span>
+<li><span class="caret"><b>Developer Guide</b></span>
 <ul class="nested">
   <li><a href="wiki/TechDocs/TechnicalDetails.md">Architecture (logical and Physical)</a></li>
   <li><a href="wiki/TechDocs/Architecture.md">Tech Stack</a></li>
@@ -30,7 +30,7 @@
 
 
 <ul id="KPIs">
-<li><span class="caret">**Scrum KPI**</span>
+<li><span class="caret"><b>Scrum KPI</b></span>
 <ul class="nested">
    <li><a href="wiki/scrum-kpi/StoryCount.md">Story Count</a></li>
   <li><a href="wiki/scrum-kpi/scrum-AverageResolutiontime.md">Average Resolution Time</a></li>  
