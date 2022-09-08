@@ -1,6 +1,6 @@
 `
 <ul id="userguide">
-<li><span class="caret">Users Guide</span>
+<li><span class="caret">**Users Guide**</span>
 <ul class="nested">
   <li><a href="wiki/TechDocs/TechnicalDetails.md">Global Configuration</a></li>
   <li><a href="wiki/TechDocs/Architecture.md">Project Configuration</a></li>
@@ -11,7 +11,7 @@
 </ul>
 
 <ul id="devguide">
-<li><span class="caret">Developer Guide</span>
+<li><span class="caret">**Developer Guide**</span>
 <ul class="nested">
   <li><a href="wiki/TechDocs/TechnicalDetails.md">Architecture (logical and Physical)</a></li>
   <li><a href="wiki/TechDocs/Architecture.md">Tech Stack</a></li>
@@ -30,7 +30,7 @@
 
 
 <ul id="KPIs">
-<li><span class="caret">Scrum KPI</span>
+<li><span class="caret">**Scrum KPI**</span>
 <ul class="nested">
    <li><a href="wiki/scrum-kpi/StoryCount.md">Story Count</a></li>
   <li><a href="wiki/scrum-kpi/scrum-AverageResolutiontime.md">Average Resolution Time</a></li>  
@@ -68,7 +68,7 @@
 </ul>
 </li>
 
-<li><span class="caret">Kanban KPI</span>
+<li><span class="caret">**Kanban KPI**</span>
 
 </ul> 
 
