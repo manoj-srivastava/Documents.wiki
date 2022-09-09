@@ -1,3 +1,3 @@
 Logical Architecture
 
-![Architecture](image\technicaldocuments\architecture.png)
+![Architecture](image/technicaldocuments/architecture.png)
