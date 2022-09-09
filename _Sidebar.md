@@ -13,8 +13,8 @@
 <ul id="devguide">
 <li><span class="caret"><b>Developer Guide</b></span>
 <ul class="nested">
-  <li><a href="wiki/TechDocs/architecture.md">Architecture (logical and Physical)</a></li>
-  <li><a href="wiki/TechDocs/Architecture.md">Tech Stack</a></li>
+  <li><a href="TechDocs/architecture.md">Architecture (logical and Physical)</a></li>
+  <li><a href="TechDocs/Architecture.md">Tech Stack</a></li>
    <li><a href="wiki/TechDocs/PhysicalArchitecture.md">Contribution Guidelines</a></li>
    <li><a href="wiki/TechDocs/TechStacks.md">Developer System Setup</a></li>
    <li><a href="wiki/TechDocs/TechStacks.md">Database and Build Setup</a></li>
