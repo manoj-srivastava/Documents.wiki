@@ -2,10 +2,10 @@
 <ul id="userguide">
 <li><span class="caret"><b>Users Guide</b></span>
 <ul class="nested">
-  <li><a href="wiki/TechDocs/TechnicalDetails.md">Global Configuration</a></li>
-  <li><a href="wiki/TechDocs/Architecture.md">Project Configuration</a></li>
-   <li><a href="wiki/TechDocs/PhysicalArchitecture.md">Access Management</a></li>
-   <li><a href="wiki/TechDocs/TechStacks.md">Supported Tools</a></li>
+  <li><a href="wiki/TechDocs/.md">Global Configuration</a></li>
+  <li><a href="wiki/TechDocs/.md">Project Configuration</a></li>
+   <li><a href="wiki/TechDocs/.md">Access Management</a></li>
+   <li><a href="wiki/TechDocs/.md">Supported Tools</a></li>
  </ul> 
 </li> 
 </ul>
@@ -13,7 +13,7 @@
 <ul id="devguide">
 <li><span class="caret"><b>Developer Guide</b></span>
 <ul class="nested">
-  <li><a href="wiki/TechDocs/TechnicalDetails.md">Architecture (logical and Physical)</a></li>
+  <li><a href="wiki/TechDocs/Architecture.md">Architecture (logical and Physical)</a></li>
   <li><a href="wiki/TechDocs/Architecture.md">Tech Stack</a></li>
    <li><a href="wiki/TechDocs/PhysicalArchitecture.md">Contribution Guidelines</a></li>
    <li><a href="wiki/TechDocs/TechStacks.md">Developer System Setup</a></li>
