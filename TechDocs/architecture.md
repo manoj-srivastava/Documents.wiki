@@ -1,1 +1,3 @@
-{\rtf1}
+Logical Architecture
+
+![Architecture](image\technicaldocuments\architecture.png)
