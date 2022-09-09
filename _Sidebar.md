@@ -2,6 +2,7 @@
 <ul id="userguide">
 <li><span class="caret"><b>Users Guide</b></span>
 <ul class="nested">
+  <li><a href="wiki/TechDocs/.md">KnowHOW Master Data Setup</a></li>
   <li><a href="wiki/TechDocs/.md">Global Configuration</a></li>
   <li><a href="wiki/TechDocs/.md">Project Configuration</a></li>
    <li><a href="wiki/TechDocs/.md">Access Management</a></li>
